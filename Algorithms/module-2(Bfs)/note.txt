@@ -1,0 +1,6 @@
+1.check 2 nodes connected or not:
+ adj_mat->o(1);
+ adj_list->o(n);
+ edge_list->o(n);
+2.all the connected nodes from a node:
+use adj_list

@@ -1,0 +1,1 @@
+{"name":"Local: input_bst","url":"/Users/mojiburrahman/Documents/untitled folder/input_bst.cpp","tests":[{"id":1754251369851,"input":"10\n2 12 \n1 -1 11 17\n-1 -1 -1 -1 -1 -1\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/mojiburrahman/Documents/untitled folder/input_bst.cpp","group":"local","local":true}
